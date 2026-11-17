@@ -1,0 +1,829 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #203650;
+}
+
+.app {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 8% 10%, #d8f2f1 0, transparent 30%),
+    radial-gradient(circle at 95% 25%, #e5e5ff 0, transparent 28%),
+    linear-gradient(135deg, #f4f8fc, #edf5f8 55%, #f5f5ff);
+}
+
+.container {
+  width: min(1380px, 94%);
+  margin: auto;
+  padding: 32px 0;
+}
+
+/* HERO */
+
+.hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 310px;
+  padding: 45px 55px;
+  overflow: hidden;
+  border-radius: 26px;
+  background: linear-gradient(115deg, #102b4d, #135b76 65%, #168b8c);
+  color: white;
+  box-shadow: 0 20px 45px #163e5b25;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 750px;
+}
+
+.tag {
+  display: inline-block;
+  padding: 9px 15px;
+  border: 1px solid #ffffff55;
+  border-radius: 30px;
+  background: #ffffff16;
+  color: #bdf3e9;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.hero h1 {
+  margin: 20px 0 12px;
+  color: white;
+  font-size: clamp(32px, 5vw, 49px);
+  line-height: 1.13;
+}
+
+.hero p {
+  max-width: 650px;
+  color: #d8e9f2;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.hero-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.hero-tags span {
+  padding: 9px 13px;
+  border: 1px solid #ffffff35;
+  border-radius: 9px;
+  background: #ffffff12;
+  color: #e7f7fa;
+  font-size: 12px;
+}
+
+.hero-art {
+  position: relative;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 210px;
+  height: 210px;
+}
+
+.hero-brain {
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 140px;
+  height: 140px;
+  border: 1px solid #ffffff50;
+  border-radius: 40px;
+  background: #ffffff18;
+  font-size: 80px;
+  backdrop-filter: blur(8px);
+}
+
+.orbit {
+  position: absolute;
+  width: 190px;
+  height: 190px;
+  border: 1px solid #ffffff35;
+  border-radius: 50%;
+}
+
+.orbit-two {
+  width: 215px;
+  height: 215px;
+}
+
+/* SECTION HEADING */
+
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 15px;
+  margin: 40px 0 22px;
+}
+
+.eyebrow {
+  color: #168c91;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.section-heading h2 {
+  margin: 7px 0;
+  color: #183b5c;
+  font-size: 28px;
+}
+
+.section-heading p {
+  margin: 0;
+  color: #718398;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.step-label {
+  padding: 9px 13px;
+  border-radius: 8px;
+  background: #e1f2f2;
+  color: #167d84;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+/* TWO SECTIONS ON SAME PAGE */
+
+.assessment-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(300px, 0.75fr);
+  align-items: start;
+  gap: 24px;
+}
+
+.clinical-card,
+.mri-card {
+  min-width: 0;
+  padding: 27px;
+  border: 1px solid #e2eaf1;
+  border-radius: 20px;
+  background: #ffffffed;
+  box-shadow: 0 12px 35px #2348660d;
+}
+
+.mri-card {
+  position: sticky;
+  top: 20px;
+}
+
+.card-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 25px;
+}
+
+.heading-icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  border-radius: 14px;
+  background: #e5f4f4;
+  font-size: 23px;
+}
+
+.card-heading h3 {
+  margin: 0 0 5px;
+  color: #183b5c;
+  font-size: 20px;
+}
+
+.card-heading p {
+  margin: 0;
+  color: #7b8b9d;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* CLINICAL FORM */
+
+.patient-id-field {
+  margin-bottom: 25px;
+}
+
+.field-section {
+  margin-top: 25px;
+}
+
+.field-section h4 {
+  margin: 0 0 16px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #e7edf2;
+  color: #197c86;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.clinical-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.form-group label {
+  color: #435a70;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  min-height: 45px;
+  padding: 11px 12px;
+  border: 1px solid #dce5ed;
+  border-radius: 9px;
+  outline: none;
+  background: #f9fbfd;
+  color: #29445e;
+  font-family: inherit;
+  font-size: 13px;
+  transition: 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #23969c;
+  background: white;
+  box-shadow: 0 0 0 3px #23969c18;
+}
+
+/* MRI UPLOAD */
+
+.upload-area {
+  display: flex;
+  min-height: 285px;
+  padding: 20px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 2px dashed #8dc7cb;
+  border-radius: 16px;
+  background: linear-gradient(145deg, #effafa, #f3f5ff);
+  text-align: center;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.upload-area:hover {
+  border-color: #168b91;
+  background: #e8f7f6;
+}
+
+.upload-symbol {
+  display: grid;
+  place-items: center;
+  width: 65px;
+  height: 65px;
+  margin-bottom: 15px;
+  border-radius: 20px;
+  background: #d9f1ef;
+  color: #16838a;
+  font-size: 36px;
+  font-weight: 300;
+}
+
+.upload-area h4 {
+  margin: 0 0 8px;
+  color: #234766;
+  font-size: 16px;
+}
+
+.upload-area p {
+  margin: 0 0 17px;
+  color: #7c8da0;
+  font-size: 12px;
+}
+
+.browse-button {
+  padding: 11px 18px;
+  border-radius: 9px;
+  background: #147e8e;
+  color: white;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.upload-area small {
+  margin-top: 14px;
+  color: #8595a5;
+  font-size: 11px;
+}
+
+.image-preview {
+  width: 100%;
+}
+
+.image-preview img {
+  display: block;
+  width: 100%;
+  max-height: 260px;
+  border-radius: 10px;
+  background: #eaf0f5;
+  object-fit: contain;
+}
+
+.preview-label {
+  display: block;
+  margin-top: 10px;
+  color: #16845d;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.selected-file {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 15px;
+  padding: 12px;
+  border: 1px solid #dce9ed;
+  border-radius: 10px;
+  background: #f6fbfc;
+}
+
+.selected-file strong,
+.selected-file small {
+  display: block;
+  overflow-wrap: anywhere;
+}
+
+.selected-file strong {
+  color: #37546b;
+  font-size: 11px;
+}
+
+.selected-file small {
+  margin-top: 4px;
+  color: #7d8c9b;
+  font-size: 10px;
+}
+
+.selected-file button {
+  padding: 7px 10px;
+  border: 1px solid #efcccc;
+  border-radius: 7px;
+  background: white;
+  color: #b84848;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.upload-info {
+  margin-top: 23px;
+  padding: 16px;
+  border-radius: 12px;
+  background: #f3f7fb;
+}
+
+.upload-info h4 {
+  margin: 0 0 11px;
+  color: #294a65;
+  font-size: 13px;
+}
+
+.upload-info p {
+  margin: 8px 0;
+  color: #718398;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.privacy-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 15px;
+  padding: 13px;
+  border-left: 3px solid #23969c;
+  border-radius: 8px;
+  background: #eef9f7;
+}
+
+.privacy-note p {
+  margin: 0;
+  color: #54737a;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+/* BUTTONS */
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 13px;
+  margin: 25px 0;
+}
+
+.reset-btn,
+.predict-btn {
+  min-height: 48px;
+  padding: 12px 23px;
+  border: none;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.reset-btn {
+  border: 1px solid #d5e0e9;
+  background: white;
+  color: #536a80;
+}
+
+.predict-btn {
+  background: linear-gradient(110deg, #147f8e, #275fa0);
+  color: white;
+  box-shadow: 0 7px 18px #236b9226;
+}
+
+.reset-btn:hover,
+.predict-btn:hover {
+  transform: translateY(-2px);
+}
+
+.predict-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ERROR AND FOOTER */
+
+.error-message {
+  margin-top: 18px;
+  padding: 13px 15px;
+  border: 1px solid #f0caca;
+  border-radius: 9px;
+  background: #fff2f2;
+  color: #b63e3e;
+  font-size: 13px;
+}
+
+footer {
+  margin-top: 40px;
+  padding: 25px 12px;
+  border-top: 1px solid #dce6ed;
+  color: #78899a;
+  text-align: center;
+}
+
+footer h3 {
+  margin: 0 0 8px;
+  color: #176d83;
+  font-size: 21px;
+}
+
+footer p {
+  margin: 6px 0;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+footer small {
+  display: block;
+  margin-top: 12px;
+  font-size: 10px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .assessment-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .mri-card {
+    position: static;
+  }
+
+  .hero-art {
+    width: 150px;
+  }
+}
+
+@media (max-width: 600px) {
+  .container {
+    width: 94%;
+    padding-top: 18px;
+  }
+
+  .hero {
+    min-height: auto;
+    padding: 28px 22px;
+    border-radius: 18px;
+  }
+
+  .hero-art {
+    display: none;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .hero p {
+    font-size: 13px;
+  }
+
+  .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .clinical-card,
+  .mri-card {
+    padding: 19px;
+  }
+
+  .clinical-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .actions {
+    flex-direction: column-reverse;
+  }
+
+  .actions button {
+    width: 100%;
+  }
+}
+
+
+/* PREDICTION RESULTS */
+
+.result-panel {
+  margin-top: 30px;
+  padding: 28px;
+  border: 1px solid #dce9ef;
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 12px 35px #23486612;
+  color: #29445e;
+}
+
+.result-panel .panel-title {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 20px;
+  color: #147f8e;
+}
+
+.result-panel .panel-title h3 {
+  margin: 0 0 5px;
+  color: #183b5c;
+  font-size: 19px;
+}
+
+.result-panel .panel-title p {
+  margin: 0;
+  color: #718398;
+  font-size: 12px;
+}
+
+.result-content {
+  padding: 25px;
+  border: 1px solid #d9eeee;
+  border-radius: 15px;
+  background: linear-gradient(120deg, #effafa, #f2f5ff);
+  text-align: center;
+}
+
+.result-content svg {
+  color: #168b91;
+}
+
+.result-content h2 {
+  margin: 12px 0;
+  color: #176d83;
+  font-size: 27px;
+  overflow-wrap: anywhere;
+}
+
+.result-content p {
+  color: #64798c;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.explanation-section {
+  margin-top: 25px;
+  padding: 22px;
+  border: 1px solid #e0eaf0;
+  border-radius: 15px;
+  background: #f8fbfd;
+}
+
+.shap-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.shap-item {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  padding: 14px;
+  border: 1px solid #e0eeee;
+  border-radius: 10px;
+  background: white;
+  color: #36566d;
+  font-size: 13px;
+}
+
+.shap-item svg {
+  flex-shrink: 0;
+  color: #168b91;
+}
+
+.explanation-note {
+  margin-top: 15px;
+  color: #627d91;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.gradcam-container {
+  margin-top: 18px;
+  text-align: center;
+}
+
+.gradcam-image {
+  display: block;
+  width: 100%;
+  max-width: 550px;
+  max-height: 450px;
+  margin: auto;
+  border: 1px solid #dce8ed;
+  border-radius: 13px;
+  background: white;
+  object-fit: contain;
+}
+
+.gradcam-container p {
+  margin-top: 13px;
+  color: #64798c;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.disclaimer {
+  margin-top: 22px;
+  padding: 16px;
+  border-left: 4px solid #168b91;
+  border-radius: 9px;
+  background: #eef9f7;
+  color: #426d70;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+@media (max-width: 600px) {
+  .result-panel {
+    padding: 18px;
+  }
+
+  .shap-list {
+    grid-template-columns: 1fr;
+  }
+
+  .result-content h2 {
+    font-size: 22px;
+  }
+}
+.field-description {
+  display: block;
+  margin-top: 6px;
+  color: #a8b4c8;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* MRI heatmap colour indicators */
+.heatmap-dot {
+  display: inline-block;
+  width: 17px;
+  height: 17px;
+  min-width: 17px;
+  border-radius: 50%;
+  margin-top: 3px;
+}
+
+.heatmap-dot.red {
+  background: #e53935;
+}
+
+.heatmap-dot.yellow {
+  background: #fdd835;
+}
+
+.heatmap-dot.green {
+  background: #43a047;
+}
+
+.heatmap-dot.blue {
+  background: #1565c0;
+}
+
+/* Additional explanation text */
+.small-note {
+  font-size: 12px;
+  color: #777;
+  line-height: 1.6;
+  margin-top: 15px;
+}
+
+/* Personalized recommendation */
+.disclaimer.warning {
+  border-left: 4px solid #e0a12e;
+  padding: 18px;
+}
+
+.disclaimer.success {
+  border-left: 4px solid #299b70;
+  padding: 18px;
+}
+
+.disclaimer.warning p,
+.disclaimer.success p {
+  line-height: 1.7;
+}
+
+/* Prediction Recommendation Heading */
+.recommendation-title h3 {
+  font-size: 27px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+/* Recommendation Main Text */
+.recommendation-box p {
+  font-size: 20px;
+  line-height: 1.9;
+  font-weight: 400;
+}
+
+/* Disclaimer and Information Text */
+.disclaimer,
+.explanation-note {
+  font-size: 19px;
+  line-height: 1.9;
+}
+
+/* Disclaimer Paragraph */
+.disclaimer p,
+.explanation-note p {
+  font-size: 19px;
+  line-height: 1.9;
+}
+
+/* Icons */
+.recommendation-title svg,
+.explanation-note svg {
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+}
+
+/* Better spacing */
+.recommendation-box {
+  padding: 28px 32px;
+  margin-top: 25px;
+}
+

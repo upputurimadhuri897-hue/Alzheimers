@@ -8,7 +8,10 @@ __pycache__/
 .env.*
 !.env.example
 
-dataset/
+dataset/*
+!dataset/features/
+dataset/features/*
+!dataset/features/X_train.csv
 datasets/
 data/raw/
 uploads/
